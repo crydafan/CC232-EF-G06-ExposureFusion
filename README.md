@@ -2,7 +2,7 @@
 
 Este es el repositorio personal de Leonardo Gabriel Estacio Huaricapcha (rol A) para el tema asignado al grupo 6: Exposure Fusion and Regional Queries.
 
-El repositorio integrador del equipo con los estándares, datos y resultados completos se encuentra en [CC232-EF-G06](https://github.com/crydafan/CC232-EF-G06)
+El repositorio integrador del equipo con los estándares, datos y resultados completos se encuentra en [CC232-EF-G06](https://github.com/crydafan/CC232-EF-G06).
 
 ## Alcance
 
